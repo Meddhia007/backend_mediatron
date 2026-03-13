@@ -1,0 +1,11 @@
+### Create the Admin Account
+POST http://localhost:8080/api/v1/auth/register
+Content-Type: application/json
+
+{
+  "firstname": "System",
+  "lastname": "Admin",
+  "email": "admin@mediatron.tn",
+  "password": "password123",
+  "role": "ADMIN"
+}
